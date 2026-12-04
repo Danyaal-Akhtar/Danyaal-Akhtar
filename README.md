@@ -1,24 +1,3 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · Danyaal-Akhtar</sub></p>
-<h1>Danyaal-Akhtar</h1>
-<h2>Computer Science Engineering Student</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/danyaal-akhtar">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/171129916?v=4" width="180" alt="danyaal-akhtar GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-
 <table width="100%">
 <tr>
 <td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
