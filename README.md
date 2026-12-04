@@ -18,19 +18,6 @@
 </table>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Computer Science Engineering Student · JavaScript · PHP · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>49 contributions · 11 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
 
 <table width="100%">
 <tr>
