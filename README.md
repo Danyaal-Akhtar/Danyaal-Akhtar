@@ -8,10 +8,7 @@
 </table>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=danyaal-akhtar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171129916%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=danyaal-akhtar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171129916%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="danyaal-akhtar GitHub proof metrics" />
-</picture>
+
 </p>
 
 <h2>Selected work</h2>
